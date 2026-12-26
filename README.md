@@ -6,10 +6,28 @@
 <p align="center">
 </p>
 
-<details>
-<summary>(..◜ᴗ◝..)</summary>
+<details> 
+  <summary> 
+(♡^꒳^)
+  </a>
+</p>
+</summary>
+ 
+    
+   <p align="center"> 
+
+    
+<p align="center">
+  <a href="https://github.com/furangyi"><img src="https://img.shields.io/badge/𝐟𝐮𝐫𝐚𝐧𝐠𝐲𝐢-color=e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a> 
+  <a href="https://github.com/constrz"><img src="https://img.shields.io/badge/𝐜𝐨𝐧𝐬𝐭𝐫𝐳-color=5c266b?style=bold-sherif&labelColor=5c266b&color=5c266b" /></a> 
+<a href="https://github.com/VilLeynn"><img src="https://img.shields.io/badge/𝐕𝐢𝐥𝐋𝐞𝐲𝐧𝐧-e29b85?style=bold-sherif" /></a>   <a    href="https://github.com/REVERISTCALICO"><img src="https://img.shields.io/badge/𝐑𝐄𝐕𝐄𝐑𝐈𝐒𝐓𝐂𝐀𝐋𝐈𝐂𝐎-211b66?style=bold-sherif" /></a> 
+  <a href="https://github.com/larrycrofts"><img src="https://img.shields.io/badge/𝐥𝐚𝐫𝐫𝐲𝐜𝐫𝐨𝐟𝐭𝐬-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
+  <a href="https://github.com/itsjustryo"><img src="https://img.shields.io/badge/𝐢𝐭𝐬𝐣𝐮𝐬𝐭𝐫𝐲𝐨-5c266b?style=bold-sherif&labelColor=5c266b&color=5c266b" /></a>
+  <a href="https://github.com/f1refist"><img src="https://img.shields.io/badge/𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭-e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a>
+  <a href="https://github.com/boyfIop"><img src="https://img.shields.io/badge/𝐛𝐨𝐲𝐟𝐥𝐨𝐩-e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a>
+  <a href="https://github.com/dyloshki"><img src="https://img.shields.io/badge/𝐝𝐲𝐥𝐨𝐬𝐡𝐤𝐢-211b66?style=bold-sherif&labelColor=211b66&color=211b66" /></a>
+  <a href="https://github.com/AcidRainII"><img src="https://img.shields.io/badge/𝐀𝐜𝐢𝐝𝐑𝐚𝐢𝐧𝐟𝐚𝐈𝐈-e29b85?style=bold-sherif&labelColor=e29b85&color=e29b85" /></a>
+  <a href="https://github.com/MAR1NAA4"><img src="https://img.shields.io/badge/𝐌𝐀𝐑𝟏𝐍𝐀𝐀𝟒-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
+  <a href="https://github.com/NER0O9"><img src="https://img.shields.io/badge/𝐍𝐄𝐑𝟎𝐎𝟗-211b66?style=bold-sherif&labelColor=211b66&color=211b66" /></a>
   
-[𝐟𝐮𝐫𝐚𝐧𝐠𝐲𝐢](https://github.com/furangyi)
-
-
-ㅤㅤ [𝐜𝐨𝐧𝐬𝐭𝐫𝐳](https://github.com/constrz) ㅤㅤ[𝐕𝐢𝐥𝐋𝐞𝐲𝐧𝐧](https://github.com/VilLeynn)ㅤㅤ [𝐑𝐄𝐕𝐄𝐑𝐈𝐒𝐓𝐂𝐀𝐋𝐈𝐂𝐎](https://github.com/REVERISTCALICO)ㅤㅤ [𝐥𝐚𝐫𝐫𝐲𝐜𝐫𝐨𝐟𝐭𝐬](https://github.com/larrycrofts)ㅤㅤ [𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭](https://github.com/f1refist) ㅤㅤ[𝐢𝐭𝐬𝐣𝐮𝐬𝐭𝐫𝐲𝐨](https://github.com/itsjustryo) ㅤㅤ[𝐝𝐲𝐥𝐨𝐬𝐡𝐤𝐢](https://github.com/dyloshki) ㅤㅤ[𝐛𝐨𝐲𝐟𝐥𝐨𝐩](https://github.com/boyfIop) ㅤㅤ[𝐀𝐜𝐢𝐝𝐑𝐚𝐢𝐧𝐟𝐚𝐈𝐈](https://github.com/AcidRainII) ㅤㅤ[𝐌𝐀𝐑𝟏𝐍𝐀𝐀𝟒](https://github.com/MAR1NAA4)ㅤㅤ[𝐍𝐄𝐑𝟎𝐎𝟗](https://github.com/NER0O9)
+ㅤ 
