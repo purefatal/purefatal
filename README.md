@@ -1,12 +1,10 @@
 <div align="center">
 
-ずっとここにいるなんていやだ。ちゃんと生きていたいの！
+死が二人を分かつまで
 
-![](https://komarev.com/ghpvc/?username=purefatal&color=e7738a&base=1000&label=ネネ)
+![](https://komarev.com/ghpvc/?username=purefatal&color=e7738a&base=1000&label=死)
 
-<details>
-<summary><img width="735" height="563" alt="Untitled86_20261226095712" src="https://github.com/user-attachments/assets/aaa70b45-6b23-4e93-8263-8d3330b75175" /></summary>
-
+<img width="231" height="300" alt="7b830869e027a593a555af900783acec (1)" src="https://github.com/user-attachments/assets/fd7718a7-b7e0-4b92-9a35-bbb979518dad" />
 <p align="center">
 </p>
 
