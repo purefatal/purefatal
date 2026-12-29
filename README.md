@@ -8,13 +8,6 @@
 <p align="center">
 </p>
 
-<details> 
-  <summary> 
-(♡^꒳^)
-  </a>
-</p>
-</summary>
- 
     
    <p align="center"> 
 
