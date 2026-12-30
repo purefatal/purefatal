@@ -23,8 +23,8 @@
   <a href="https://github.com/dyloshki"><img src="https://img.shields.io/badge/𝐝𝐲𝐥𝐨𝐬𝐡𝐤𝐢-5a3b6a?style=bold-sherif&labelColor=5a3b6a&color=5a3b6a" /></a>
   <a href="https://github.com/PINEC0NE-PIE"><img src="https://img.shields.io/badge/𝐏𝐈𝐍𝐄𝐂𝟎𝐍𝐄--𝐏𝐈𝐍𝐄-53156b?style=bold-sherif&labelColor=53156b&color=53156b" /></a>
   <a href="https://github.com/AcidRainII"><img src="https://img.shields.io/badge/𝐀𝐜𝐢𝐝𝐑𝐚𝐢𝐧𝐟𝐚𝐈𝐈-53156b?style=bold-sherif&labelColor=53156b&color=53156b" /></a>
-<a href="https://github.com/maapicc"><img src="https://img.shields.io/badge/𝐦𝐚𝐚𝐩𝐢𝐜𝐜-0d0b5d?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
-    <a href="https://github.com/MAR1NAA4"><img src="https://img.shields.io/badge/𝐌𝐀𝐑𝟏𝐍𝐀𝐀𝟒-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
-  <a href="https://github.com/NER0O9"><img src="https://img.shields.io/badge/𝐍𝐄𝐑𝟎𝐎𝟗-e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a>
+<a href="https://github.com/maapicc"><img src="https://img.shields.io/badge/𝐦𝐚𝐚𝐩𝐢𝐜𝐜-0d0b5d?style=bold-sherif&labelColor=0d0b5d&color=0d0b5d" /></a>
+    <a href="https://github.com/MAR1NAA4"><img src="https://img.shields.io/badge/𝐌𝐀𝐑𝟏𝐍𝐀𝐀𝟒-0d0b5d?style=bold-sherif&labelColor=0d0b5d&color=0d0b5d" /></a>
+  <a href="https://github.com/NER0O9"><img src="https://img.shields.io/badge/𝐍𝐄𝐑𝟎𝐎𝟗-0d0b5d?style=bold-sherif&labelColor=0d0b5d&color=0d0b5d" /></a>
   
 ㅤ 
