@@ -13,17 +13,17 @@
 
     
 <p align="center">
-  <a href="https://github.com/furangyi"><img src="https://img.shields.io/badge/𝐟𝐮𝐫𝐚𝐧𝐠𝐲𝐢-color=e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a> 
-  <a href="https://github.com/f1refist"><img src="https://img.shields.io/badge/𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭-211b66?style=bold-sherif&labelColor=211b66&color=211b66" /></a>
-  <a href="https://github.com/constrz"><img src="https://img.shields.io/badge/𝐜𝐨𝐧𝐬𝐭𝐫𝐳-color=5c266b?style=bold-sherif&labelColor=5c266b&color=5c266b" /></a> 
-<a href="https://github.com/VilLeynn"><img src="https://img.shields.io/badge/𝐕𝐢𝐥𝐋𝐞𝐲𝐧𝐧-e29b85?style=bold-sherif" /></a>   <a    href="https://github.com/REVERISTCALICO"><img src="https://img.shields.io/badge/𝐑𝐄𝐕𝐄𝐑𝐈𝐒𝐓𝐂𝐀𝐋𝐈𝐂𝐎-211b66?style=bold-sherif" /></a> 
-  <a href="https://github.com/larrycrofts"><img src="https://img.shields.io/badge/𝐥𝐚𝐫𝐫𝐲𝐜𝐫𝐨𝐟𝐭𝐬-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
-  <a href="https://github.com/itsjustryo"><img src="https://img.shields.io/badge/𝐢𝐭𝐬𝐣𝐮𝐬𝐭𝐫𝐲𝐨-5c266b?style=bold-sherif&labelColor=5c266b&color=5c266b" /></a>
-  <a href="https://github.com/boyfIop"><img src="https://img.shields.io/badge/𝐛𝐨𝐲𝐟𝐥𝐨𝐩-e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a>
-  <a href="https://github.com/dyloshki"><img src="https://img.shields.io/badge/𝐝𝐲𝐥𝐨𝐬𝐡𝐤𝐢-211b66?style=bold-sherif&labelColor=211b66&color=211b66" /></a>
-  <a href="https://github.com/PINEC0NE-PIE"><img src="https://img.shields.io/badge/𝐏𝐈𝐍𝐄𝐂𝟎𝐍𝐄--𝐏𝐈𝐍𝐄-5c266b?style=bold-sherif&labelColor=5c266b&color=5c266b" /></a>
-  <a href="https://github.com/AcidRainII"><img src="https://img.shields.io/badge/𝐀𝐜𝐢𝐝𝐑𝐚𝐢𝐧𝐟𝐚𝐈𝐈-e29b85?style=bold-sherif&labelColor=e29b85&color=e29b85" /></a>
-<a href="https://github.com/maapicc"><img src="https://img.shields.io/badge/𝐦𝐚𝐚𝐩𝐢𝐜𝐜-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
+  <a href="https://github.com/furangyi"><img src="https://img.shields.io/badge/𝐟𝐮𝐫𝐚𝐧𝐠𝐲𝐢-color=d4f39e?style=bold-sherif&labelColor=d4f39e&color=d4f39e" /></a> 
+  <a href="https://github.com/f1refist"><img src="https://img.shields.io/badge/𝐟𝟏𝐫𝐞𝐟𝐢𝐬𝐭-d4f39e?style=bold-sherif&labelColor=d4f39e&color=d4f39e" /></a>
+  <a href="https://github.com/constrz"><img src="https://img.shields.io/badge/𝐜𝐨𝐧𝐬𝐭𝐫𝐳-color=d4f39e?style=bold-sherif&labelColor=d4f39e&color=d4f39e" /></a> 
+<a href="https://github.com/VilLeynn"><img src="https://img.shields.io/badge/𝐕𝐢𝐥𝐋𝐞𝐲𝐧𝐧-ca7382?style=bold-sherif" /></a>   <a    href="https://github.com/REVERISTCALICO"><img src="https://img.shields.io/badge/𝐑𝐄𝐕𝐄𝐑𝐈𝐒𝐓𝐂𝐀𝐋𝐈𝐂𝐎-ca7382?style=bold-sherif" /></a> 
+  <a href="https://github.com/larrycrofts"><img src="https://img.shields.io/badge/𝐥𝐚𝐫𝐫𝐲𝐜𝐫𝐨𝐟𝐭𝐬-c2377f?style=bold-sherif&labelColor=c2377c&color=c2377c" /></a>
+  <a href="https://github.com/itsjustryo"><img src="https://img.shields.io/badge/𝐢𝐭𝐬𝐣𝐮𝐬𝐭𝐫𝐲𝐨-c2377c?style=bold-sherif&labelColor=c2377c&color=c2377c" /></a>
+  <a href="https://github.com/boyfIop"><img src="https://img.shields.io/badge/𝐛𝐨𝐲𝐟𝐥𝐨𝐩-5a3b6a?style=bold-sherif&labelColor=5a3b6a&color=5a3b6a" /></a>
+  <a href="https://github.com/dyloshki"><img src="https://img.shields.io/badge/𝐝𝐲𝐥𝐨𝐬𝐡𝐤𝐢-5a3b6a?style=bold-sherif&labelColor=5a3b6a&color=5a3b6a" /></a>
+  <a href="https://github.com/PINEC0NE-PIE"><img src="https://img.shields.io/badge/𝐏𝐈𝐍𝐄𝐂𝟎𝐍𝐄--𝐏𝐈𝐍𝐄-53156b?style=bold-sherif&labelColor=53156b&color=53156b" /></a>
+  <a href="https://github.com/AcidRainII"><img src="https://img.shields.io/badge/𝐀𝐜𝐢𝐝𝐑𝐚𝐢𝐧𝐟𝐚𝐈𝐈-53156b?style=bold-sherif&labelColor=53156b&color=53156b" /></a>
+<a href="https://github.com/maapicc"><img src="https://img.shields.io/badge/𝐦𝐚𝐚𝐩𝐢𝐜𝐜-0d0b5d?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
     <a href="https://github.com/MAR1NAA4"><img src="https://img.shields.io/badge/𝐌𝐀𝐑𝟏𝐍𝐀𝐀𝟒-eacf91?style=bold-sherif&labelColor=eacf91&color=eacf91" /></a>
   <a href="https://github.com/NER0O9"><img src="https://img.shields.io/badge/𝐍𝐄𝐑𝟎𝐎𝟗-e35089?style=bold-sherif&labelColor=e35089&color=e35089" /></a>
   
